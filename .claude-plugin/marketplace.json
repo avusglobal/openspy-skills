@@ -1,0 +1,14 @@
+{
+  "description": "Public OpenSpy skills for your AI.",
+  "name": "openspy-skills",
+  "owner": {
+    "name": "OpenSpy"
+  },
+  "plugins": [
+    {
+      "description": "OpenSpy skills: find and study winning offers with your AI.",
+      "name": "openspy",
+      "source": "./plugins/openspy"
+    }
+  ]
+}

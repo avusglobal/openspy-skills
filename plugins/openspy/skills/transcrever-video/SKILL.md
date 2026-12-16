@@ -2,7 +2,7 @@
 name: transcrever-video
 description: Transcribes a sales video (VSL) or an ad's audio on the user's own computer, for free, and returns timed text. Use when the user asks to transcribe a video or to know what an ad says, and the UltraSpy base has no transcript for it yet.
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
 ---
 
 # Transcribe a video on this computer
@@ -35,4 +35,4 @@ Always answer the person in their own language, in plain words. The transcriptio
 5. The script prints JSON in the shape UltraSpy's save tool accepts:
    `{ kind: "transcript", videoUrl, adId?, language, segments: [{ startSeconds, endSeconds, text }], text, model, source: "skill" }`.
    With `--timed-text` it prints only the timed text (`[m:ss] line`), the same format as the site.
-6. Show the text to the person. Save it to their account only if they ask.
+6. Show the text to the person. Save it to their account only if they ask. Saving needs the OpenSpy subscription: if the save answers with `code: "paid_item"`, say so in one line and keep the text here.

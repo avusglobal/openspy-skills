@@ -2,12 +2,12 @@
 name: garimpar-ofertas-escaladas
 description: Finds the scaled direct-response offers of a niche and country in the open ad libraries (Meta and Google), ranked by active ads and days running, without big brands, shown as the ad grid or a table. Use when the person asks for scaled, validated, paused or winning offers or ads of a niche, "garimpar ofertas", or "ofertas escaladas de <nicho> no <país>".
 metadata:
-  version: "1.1.0"
+  version: "1.1.1"
 ---
 
 # Find scaled offers
 
-Answer in the person's language, in plain words, short. The OpenSpy tools used here are free. Never name the data sources behind them.
+Answer in the person's language, in plain words, short. Searching with these tools is free; saving (`save_spy`, `save_offer`, `save_ad`) needs the OpenSpy subscription. Never name the data sources behind them.
 
 ## 1. Ask only what is missing
 
@@ -37,9 +37,9 @@ Also call `search_offers` with `stage: "scaled"`, `country`, `language`, `limit:
 
 - **Validated only** or **paused only**: filter the same results by the tabs above.
 - **Look at the ads** of one offer: its `ads` with creative, text, dates and `libraryUrl`.
-- **Save**: `save_spy` for what the person wants to keep; `list_collections` and `create_collection` organize collections; `save_offer` and `save_ad` work for offers of our base (`inBase`).
+- **Save**: `save_spy` for what the person wants to keep; `list_collections` and `create_collection` organize collections; `save_offer` and `save_ad` work for offers of our base (`inBase`). Saving is part of the subscription: if a save answers with `code: "paid_item"`, say so once, in one line, and go on without saving. Never push the plan.
 - **Minhas ofertas**: everything the person captured is kept there; `search_my_offers` finds it again and `get_my_offer` opens one.
 - **Analyse the funnel**: if you can run programs on the person's computer and the skill "ver-o-funil" is installed, use it. Otherwise call `get_page_section`: if the answer is a paid item (`code: "paid_item"`), say in one line that this part is in the paid plan, and offer the other steps.
 - **Another niche or country**: search again.
 
-Say once, in one short line, the first time something is kept: what the person spies is saved in "Minhas ofertas" and, once checked, in the common base.
+Say once, in one short line, the first time something is really saved: what the person spies is saved in "Minhas ofertas" and, once checked, in the common base.

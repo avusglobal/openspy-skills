@@ -2,7 +2,7 @@
 name: ver-o-funil
 description: Walks an offer's sales funnel (quiz, offer page, checkout) in a browser on the user's own computer, for free, and shows every step with the price and the checkout platform. Use when the user says "veja o funil deste anúncio: <link>", "see this funnel", or gives an ad link or page address and wants to know where it leads and what it costs.
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
 ---
 
 # See the funnel on this computer
@@ -44,4 +44,4 @@ End with the line "Fica no seu histórico, com os prints". No long text; never p
 
 ## Save it
 
-Send `saveItem` from the output to the `save_spy` tool (kind `funnel`; screenshots stay on the person's computer, only the addresses and the price are sent). Then say in one line (the notice, in the person's language): "Goes to your history and, once checked, to the common base." If `save_spy` is not available, say that the funnel was only shown here.
+Send `saveItem` from the output to the `save_spy` tool (kind `funnel`; screenshots stay on the person's computer, only the addresses and the price are sent). Then say in one line (the notice, in the person's language): "Goes to your history and, once checked, to the common base." Saving is part of the OpenSpy subscription: if `save_spy` answers with `code: "paid_item"` (or is not available), say in one line that the funnel was only shown here and that saving it needs the subscription, without pushing it.
